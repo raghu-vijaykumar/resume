@@ -21,7 +21,7 @@ Software engineer with 10 years of experience building cloud platforms, distribu
 - Modernized control-plane CI/CD with automated security patching, deployment-failure escalation, and Docker/Maven optimization, cutting build times by **50%** and standardizing release execution.
 - Established one-box integration and post-deployment validation, increasing recorded integration-test coverage from **0% to 30%** and introducing scenario gates across **10 functional areas**.
 - Built Spring Shell and GraalVM CLI tooling for environment setup and enterprise configuration, reducing selected onboarding workflows from **several days to under one hour**.
-- Standardized OpenSearch recovery for snapshot-based environments through a repeatable, restart-safe reindexing runbook, validated on **117 indices and 3.4 million documents**.
+- Automated the post-restore recovery workflow for OpenSearch and LSO Large Semantic Objects, replacing **4–5 hours of manual reindexing** and ~**2 hours of Object Storage media/link recovery** per environment with an integrated, restart-safe restore process.
 - Delivered an observability interface consolidating **27 development environments and 91 automation-hardening stories**, with source-health indicators and drill-downs for operational visibility.
 - Built a TypeScript/Playwright framework for repeatable L0 developer environment validation, integrating on-demand and post-provisioning runs to save **2-3 days of developer effort**.
 - Championed AI-assisted engineering through reusable Codex workflows for PR review, CI recovery, SSH/SQL operations, and documentation publishing; led training and knowledge-sharing sessions reaching **60+ participants**.

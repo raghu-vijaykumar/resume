@@ -27,10 +27,50 @@ CAREER_ACCENT = colors.HexColor('#0B6F66')
 MUTED = colors.HexColor('#52616b')
 RULE = colors.HexColor('#d5dee4')
 FONT_DIR = Path(reportlab.__file__).resolve().parent / 'fonts'
-pdfmetrics.registerFont(TTFont('ResumeSans', str(FONT_DIR / 'Vera.ttf')))
-pdfmetrics.registerFont(TTFont('ResumeSans-Bold', str(FONT_DIR / 'VeraBd.ttf')))
+
+
+def resolve_font_path(*candidates: str) -> str | None:
+    for candidate in candidates:
+        path = Path(candidate)
+        if path.exists():
+            return str(path)
+    return None
+
+
+calibri_regular = resolve_font_path(
+    r'C:\Windows\Fonts\calibri.ttf',
+    r'C:\Windows\Fonts\Calibri.ttf',
+    str(FONT_DIR / 'calibri.ttf'),
+)
+calibri_bold = resolve_font_path(
+    r'C:\Windows\Fonts\calibrib.ttf',
+    r'C:\Windows\Fonts\Calibri Bold.ttf',
+    str(FONT_DIR / 'calibrib.ttf'),
+)
+calibri_italic = resolve_font_path(
+    r'C:\Windows\Fonts\calibrii.ttf',
+    r'C:\Windows\Fonts\Calibri Italic.ttf',
+    str(FONT_DIR / 'calibrii.ttf'),
+)
+calibri_bolditalic = resolve_font_path(
+    r'C:\Windows\Fonts\calibriz.ttf',
+    r'C:\Windows\Fonts\Calibri Bold Italic.ttf',
+    str(FONT_DIR / 'calibriz.ttf'),
+)
+
+if calibri_regular:
+    pdfmetrics.registerFont(TTFont('ResumeSans', calibri_regular))
+    pdfmetrics.registerFont(TTFont('ResumeSans-Bold', calibri_bold or calibri_regular))
+    pdfmetrics.registerFont(TTFont('ResumeSans-Italic', calibri_italic or calibri_regular))
+    pdfmetrics.registerFont(TTFont('ResumeSans-BoldItalic', calibri_bolditalic or calibri_bold or calibri_regular))
+else:
+    pdfmetrics.registerFont(TTFont('ResumeSans', str(FONT_DIR / 'Vera.ttf')))
+    pdfmetrics.registerFont(TTFont('ResumeSans-Bold', str(FONT_DIR / 'VeraBd.ttf')))
+    pdfmetrics.registerFont(TTFont('ResumeSans-Italic', str(FONT_DIR / 'VeraIt.ttf')))
+    pdfmetrics.registerFont(TTFont('ResumeSans-BoldItalic', str(FONT_DIR / 'VeraBI.ttf')))
+
 pdfmetrics.registerFontFamily('ResumeSans', normal='ResumeSans', bold='ResumeSans-Bold',
-                            italic='ResumeSans', boldItalic='ResumeSans-Bold')
+                            italic='ResumeSans-Italic', boldItalic='ResumeSans-BoldItalic')
 
 
 def inline(text: str) -> str:
@@ -41,30 +81,30 @@ def inline(text: str) -> str:
     return re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', text)
 
 
-def styles(font_size: float = 9.7) -> dict[str, ParagraphStyle]:
-    base = dict(fontName='ResumeSans', fontSize=font_size, leading=12.0,
+def styles(font_size: float = 11.2) -> dict[str, ParagraphStyle]:
+    base = dict(fontName='ResumeSans', fontSize=font_size, leading=13.5,
                 textColor=INK, spaceAfter=2.4, splitLongWords=False)
     return {
         'body': ParagraphStyle('body', **base),
         'bullet': ParagraphStyle('bullet', **{**base, 'spaceAfter': 2.4},
                                 leftIndent=9, firstLineIndent=-9),
-        'name': ParagraphStyle('name', fontName='ResumeSans-Bold', fontSize=18,
-                              leading=22, textColor=INK, spaceAfter=3, alignment=TA_CENTER),
-        'headline': ParagraphStyle('headline', fontName='ResumeSans', fontSize=10.4,
-                                  leading=14, textColor=ACCENT, spaceAfter=4, alignment=TA_CENTER),
-        'contact': ParagraphStyle('contact', fontName='ResumeSans', fontSize=8.8,
-                                 leading=11.5, textColor=MUTED, spaceAfter=2, alignment=TA_CENTER),
-        'section': ParagraphStyle('section', fontName='ResumeSans-Bold', fontSize=10.4,
-                                 leading=13, textColor=ACCENT, spaceBefore=8,
+        'name': ParagraphStyle('name', fontName='ResumeSans-Bold', fontSize=19.5,
+                              leading=23.5, textColor=INK, spaceAfter=3, alignment=TA_CENTER),
+        'headline': ParagraphStyle('headline', fontName='ResumeSans', fontSize=11.9,
+                                  leading=15.5, textColor=ACCENT, spaceAfter=4, alignment=TA_CENTER),
+        'contact': ParagraphStyle('contact', fontName='ResumeSans', fontSize=10.3,
+                                 leading=12.8, textColor=MUTED, spaceAfter=2, alignment=TA_CENTER),
+        'section': ParagraphStyle('section', fontName='ResumeSans-Bold', fontSize=11.9,
+                                 leading=14.5, textColor=ACCENT, spaceBefore=8,
                                  spaceAfter=3, keepWithNext=True),
-        'company': ParagraphStyle('company', fontName='ResumeSans-Bold', fontSize=10.4,
-                                 leading=13, textColor=CAREER_ACCENT, spaceBefore=4,
+        'company': ParagraphStyle('company', fontName='ResumeSans-Bold', fontSize=11.9,
+                                 leading=14.5, textColor=CAREER_ACCENT, spaceBefore=4,
                                  spaceAfter=0, keepWithNext=True),
-        'role': ParagraphStyle('role', fontName='ResumeSans-Bold', fontSize=9.3,
-                              leading=12, textColor=CAREER_ACCENT, spaceAfter=0,
+        'role': ParagraphStyle('role', fontName='ResumeSans-Bold', fontSize=10.8,
+                              leading=13.5, textColor=CAREER_ACCENT, spaceAfter=0,
                               keepWithNext=True),
-        'right': ParagraphStyle('right', fontName='ResumeSans', fontSize=8.8,
-                               leading=12, textColor=MUTED, alignment=TA_RIGHT),
+        'right': ParagraphStyle('right', fontName='ResumeSans', fontSize=10.3,
+                               leading=13.5, textColor=MUTED, alignment=TA_RIGHT),
     }
 
 
@@ -84,7 +124,7 @@ def header_row(text: str, kind: str, width: float, ss) -> Table:
     return table
 
 
-def build(source: Path, output: Path, font_size: float = 9.7) -> None:
+def build(source: Path, output: Path, font_size: float = 11.2) -> None:
     ss = styles(font_size)
     doc = BaseDocTemplate(str(output), pagesize=A4, leftMargin=38, rightMargin=38,
                           topMargin=31, bottomMargin=32, title='Raghu Vijaykumar - Resume',
