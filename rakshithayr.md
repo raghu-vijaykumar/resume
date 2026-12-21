@@ -31,8 +31,7 @@ Global travel technology platform delivering airline booking, distribution, and 
 #### Senior QA Engineer – API Automation | August 2023 – Present
 
 - Automated airline API test suites using TTS and Avisto frameworks compatible with Python 2 & 3, reducing manual regression effort by 60%.
-- Use Copilot and Claude to draft test plans and turn feature requirements into test cases for automation.
-- Use AI to write and refine Robot Framework test scripts and validate feature behavior against requirements.
+- Use Copilot and Claude to draft test plans, turn requirements into automated test cases, write and refine Robot Framework scripts, and validate feature behavior against requirements.
 - Collaborated with developers, product owners, program managers, and business analysts to validate complex airline booking workflows.
 - Designed airline-specific automated sanity suites, enabling continuous regression validation across providers including FLX, ALTEA NDC, BA, IB, and Navitaire.
 - Performed extensive SOAP API testing for booking, payment, fraud detection, and exchange flows, preventing critical production issues.
