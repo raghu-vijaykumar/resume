@@ -137,7 +137,7 @@ def build(source: Path, output: Path, font_size: float = 11.2) -> None:
     ss = styles(9.4 if compact else font_size)
     if compact:
         for key in ('body', 'bullet'):
-            ss[key].leading = 11.6
+            ss[key].leading = 12.1
             ss[key].spaceAfter = 1.9
         for key in ('company', 'role', 'right', 'section'):
             ss[key].fontSize -= 1
@@ -149,7 +149,7 @@ def build(source: Path, output: Path, font_size: float = 11.2) -> None:
         ss['headline'].spaceAfter = 0
     margin = 27 if compact else 38
     doc = BaseDocTemplate(str(output), pagesize=A4, leftMargin=margin, rightMargin=margin,
-                          topMargin=22 if compact else 31, bottomMargin=24 if compact else 32, title=f'{name} - Resume',
+                          topMargin=22 if compact else 31, bottomMargin=14 if compact else 32, title=f'{name} - Resume',
                           author=name, subject='Resume')
     width = A4[0] - doc.leftMargin - doc.rightMargin
 
