@@ -12,7 +12,7 @@ Software Testing professional with 7 years of experience in Manual and Automatio
 
 ## Skills
 
-- **AI-assisted testing:** Copilot and Claude for test planning, automation test design, Robot Framework scripting, and feature validation.
+- **AI-assisted testing:** ChatGPT and Copilot for test planning, automation test design, Robot Framework scripting, and feature validation.
 - **Manual Testing:** Functional, Regression, UAT, End-to-End, Exploratory, Globalization testing.
 - **Automation Testing:** Selenium WebDriver, Autometrics, VS Code, TTS Avisto Framework
 - **API Testing:** REST API testing using POSTMAN.
@@ -31,7 +31,7 @@ Global travel technology platform delivering airline booking, distribution, and 
 #### Senior QA Engineer – API Automation | August 2023 – Present
 
 - Automated airline API test suites using TTS and Avisto frameworks compatible with Python 2 & 3, reducing manual regression effort by 60%.
-- Use Copilot and Claude to draft test plans, turn requirements into automated test cases, write and refine Robot Framework scripts, and validate feature behavior against requirements.
+- Use ChatGPT and Copilot to draft test plans, design automated test cases, write and refine Robot Framework scripts, and validate feature behavior against requirements.
 - Collaborated with developers, product owners, program managers, and business analysts to validate complex airline booking workflows.
 - Designed airline-specific automated sanity suites, enabling continuous regression validation across providers including FLX, ALTEA NDC, BA, IB, and Navitaire.
 - Performed extensive SOAP API testing for booking, payment, fraud detection, and exchange flows, preventing critical production issues.
