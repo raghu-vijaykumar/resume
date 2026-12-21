@@ -13,13 +13,13 @@ Software Testing professional with 7 years of experience in Manual and Automatio
 ## Skills
 
 - **AI-assisted testing:** ChatGPT and Copilot for test planning, automation test design, Robot Framework scripting, and feature validation.
-- **Manual Testing:** Functional, Regression, UAT, End-to-End, Exploratory, Globalization testing.
-- **Automation Testing:** Selenium WebDriver, Autometrics, VS Code, TTS Avisto Framework
-- **API Testing:** REST API testing using POSTMAN.
-- **Accessibility Testing:** JAWS, NVDA.
+- **Manual Testing:** Functional, regression, integration, smoke, system, negative cases, UI, API, backend, UAT, end-to-end, exploratory, sanity.
+- **API Testing:** REST API testing with Postman and API test automation with TTS and Avisto.
+- **Automation Testing:** Web automation with Selenium and Playwright, Autometrics, VS Code, and the TTS Avisto Framework.
+- **Programming Languages:** Java and Python.
 - **Testing Processes:** QA STLC, Defect Life Cycle, Test Case Design Techniques.
 - **Agile:** SCRUM methodology, sprint testing, grooming, and planning.
-- **CI/CD:** Git, Jenkins, Docker (exposure).
+- **CI/CD:** Git and Jenkins.
 - **Test Management & Utilities:** JIRA, VS Code (TTS), WinApproach, WinSCP, PuTTY.
 
 ## Work Experience
