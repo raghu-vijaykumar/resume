@@ -130,13 +130,33 @@ def build(source: Path, output: Path, font_size: float = 11.2) -> None:
     name = next((line.strip()[2:].strip() for line in lines if line.strip().startswith('# ')), '')
     if not name:
         raise ValueError('Expected a Markdown heading with the candidate name')
-    ss = styles(font_size)
-    doc = BaseDocTemplate(str(output), pagesize=A4, leftMargin=38, rightMargin=38,
-                          topMargin=31, bottomMargin=32, title=f'{name} - Resume',
+    # Keep the layout choice with the source so normal builds reproduce it.
+    compact = '<!-- compact -->' in lines
+    if compact:
+        lines.remove('<!-- compact -->')
+    ss = styles(9.4 if compact else font_size)
+    if compact:
+        for key in ('body', 'bullet'):
+            ss[key].leading = 11.6
+            ss[key].spaceAfter = 1.9
+        for key in ('company', 'role', 'right', 'section'):
+            ss[key].fontSize -= 1
+            ss[key].leading = 12
+        ss['section'].spaceBefore = 7
+        ss['section'].spaceAfter = 2
+        ss['name'].leading = 20
+        ss['name'].spaceAfter = 0
+        ss['headline'].spaceAfter = 0
+    margin = 27 if compact else 38
+    doc = BaseDocTemplate(str(output), pagesize=A4, leftMargin=margin, rightMargin=margin,
+                          topMargin=22 if compact else 31, bottomMargin=24 if compact else 32, title=f'{name} - Resume',
                           author=name, subject='Resume')
     width = A4[0] - doc.leftMargin - doc.rightMargin
 
     def page(canvas, document):
+        # A single sheet needs no running header or page number.
+        if compact:
+            return
         canvas.saveState()
         if document.page > 1:
             canvas.setFont('ResumeSans', 7.8)
@@ -196,7 +216,7 @@ def build(source: Path, output: Path, font_size: float = 11.2) -> None:
             flush_role()
             pending_company = header_row(line[4:], 'company', width, ss)
             if company_seen:
-                pending_company.spaceBefore = 10
+                pending_company.spaceBefore = 7 if compact else 10
             company_seen = True
         elif line.startswith('#### '):
             flush_role()

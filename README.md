@@ -19,3 +19,5 @@ python build_resume.py --source rakshithayr.md --output rakshithayr.pdf
 ```
 
 The first level-one heading supplies the PDF author and footer name. Place `<!-- pagebreak -->` between employers to start the next employer on a new page.
+
+Use `<!-- compact -->` on its own line for smaller margins and tighter typography without running headers or footers. Check the page count after editing.

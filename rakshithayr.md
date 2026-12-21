@@ -1,3 +1,5 @@
+<!-- compact -->
+
 # Rakshitha YR
 
 Senior QA Engineer
@@ -36,8 +38,6 @@ Global travel technology platform delivering airline booking, distribution, and 
 - Performed extensive SOAP API testing for booking, payment, fraud detection, and exchange flows, preventing critical production issues.
 - Analyzed incident reports and PTRs monthly, resolving over ten issues while improving platform stability and overall release confidence.
 - Contributed to effort estimations, backlog refinement, and sprint planning, improving sprint predictability and on-time delivery by 20%.
-
-<!-- pagebreak -->
 
 ### Metricstream Infotech Pvt. Ltd.
 
