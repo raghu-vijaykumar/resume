@@ -30,13 +30,16 @@ Global travel technology platform delivering airline booking, distribution, and 
 
 #### Senior QA Engineer – API Automation | August 2023 – Present
 
-- Automated airline API test suites using TTS and Avisto frameworks compatible with Python 2 & 3, reducing manual regression effort by 60%.
-- Use ChatGPT and Copilot to draft test plans, design automated test cases, write and refine Robot Framework scripts, and validate feature behavior against requirements.
-- Collaborated with developers, product owners, program managers, and business analysts to validate complex airline booking workflows.
-- Designed airline-specific automated sanity suites, enabling continuous regression validation across providers including FLX, ALTEA NDC, BA, IB, and Navitaire.
-- Performed extensive SOAP API testing for booking, payment, fraud detection, and exchange flows, preventing critical production issues.
-- Analyzed incident reports and PTRs monthly, resolving over ten issues while improving platform stability and overall release confidence.
-- Contributed to effort estimations, backlog refinement, and sprint planning, improving sprint predictability and on-time delivery by 20%.
+- Tested hospitality REST APIs in Postman to verify that requests, responses, and XML payloads matched business rules.
+- Expanded test coverage and cut preparation time by using AI to draft and refine test plans, scenarios, and test cases.
+- Built and ran automated backend API tests in PyCharm using Python and Robot Framework to make validation of API behavior, response data, and business workflows repeatable.
+- Cut manual migration effort by 80% using GitHub Copilot, ChatGPT, and cloud-based AI models to migrate test cases and automation scripts between frameworks while maintaining script compatibility.
+- Automated airline API tests with TTS and Avisto for Python 2 and 3, cutting manual regression effort by 60%.
+- Worked with developers, product owners, program managers, and analysts to verify booking flows against business requirements.
+- Enabled continuous regression testing across five providers with automated sanity suites for FLX, ALTEA NDC, BA, IB, and Navitaire.
+- Prevented critical production issues by testing SOAP APIs for booking, payment, fraud detection, and exchanges.
+- Reviewed incident reports and PTRs monthly, resolving over ten issues and improving platform stability.
+- Helped improve sprint predictability and on-time delivery by 20% through estimation, backlog refinement, and sprint planning.
 
 ### Metricstream Infotech Pvt. Ltd.
 

@@ -137,8 +137,8 @@ def build(source: Path, output: Path, font_size: float = 11.2) -> None:
     ss = styles(9.4 if compact else font_size)
     if compact:
         for key in ('body', 'bullet'):
-            ss[key].leading = 12.1
-            ss[key].spaceAfter = 1.9
+            ss[key].leading = 11.4
+            ss[key].spaceAfter = 1.5
         for key in ('company', 'role', 'right', 'section'):
             ss[key].fontSize -= 1
             ss[key].leading = 12
