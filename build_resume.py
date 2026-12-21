@@ -16,7 +16,7 @@ from reportlab.lib.styles import ParagraphStyle
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import (
-    BaseDocTemplate, Frame, HRFlowable, PageTemplate,
+    BaseDocTemplate, Frame, HRFlowable, PageBreak, PageTemplate,
     Paragraph, Spacer, Table, TableStyle,
 )
 
@@ -125,10 +125,15 @@ def header_row(text: str, kind: str, width: float, ss) -> Table:
 
 
 def build(source: Path, output: Path, font_size: float = 11.2) -> None:
+    # Use the same identity for the visible header, running footer and PDF metadata.
+    lines = source.read_text(encoding='utf-8').splitlines()
+    name = next((line.strip()[2:].strip() for line in lines if line.strip().startswith('# ')), '')
+    if not name:
+        raise ValueError('Expected a Markdown heading with the candidate name')
     ss = styles(font_size)
     doc = BaseDocTemplate(str(output), pagesize=A4, leftMargin=38, rightMargin=38,
-                          topMargin=31, bottomMargin=32, title='Raghu Vijaykumar - Resume',
-                          author='Raghu Vijaykumar', subject='Cloud, distributed systems and AI engineering')
+                          topMargin=31, bottomMargin=32, title=f'{name} - Resume',
+                          author=name, subject='Resume')
     width = A4[0] - doc.leftMargin - doc.rightMargin
 
     def page(canvas, document):
@@ -136,13 +141,13 @@ def build(source: Path, output: Path, font_size: float = 11.2) -> None:
         if document.page > 1:
             canvas.setFont('ResumeSans', 7.8)
             canvas.setFillColor(MUTED)
-            canvas.drawString(doc.leftMargin, A4[1] - 20, 'Raghu Vijaykumar | Professional Experience')
+            canvas.drawString(doc.leftMargin, A4[1] - 20, f'{name} | Resume')
         canvas.setStrokeColor(RULE)
         canvas.setLineWidth(0.4)
         canvas.line(doc.leftMargin, 23, A4[0] - doc.rightMargin, 23)
         canvas.setFont('ResumeSans', 7.5)
         canvas.setFillColor(MUTED)
-        canvas.drawString(doc.leftMargin, 12, 'Raghu Vijaykumar')
+        canvas.drawString(doc.leftMargin, 12, name)
         canvas.drawRightString(A4[0] - doc.rightMargin, 12, str(document.page))
         canvas.restoreState()
 
@@ -163,11 +168,16 @@ def build(source: Path, output: Path, font_size: float = 11.2) -> None:
     in_header = True
     header_lines = 0
     company_seen = False
-    for raw in source.read_text(encoding='utf-8').splitlines():
+    for raw in lines:
         line = raw.strip()
         if not line:
             continue
-        if line == '---':
+        # Allow a deliberate break between employers without printing markup.
+        if line == '<!-- pagebreak -->':
+            flush_role()
+            story.append(PageBreak())
+            company_seen = False
+        elif line == '---':
             story.append(Spacer(1, 3))
             story.append(HRFlowable(width='100%', thickness=1.1, color=ACCENT))
             story.append(Spacer(1, 8))
