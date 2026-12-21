@@ -8,7 +8,7 @@ rakshithayr92@gmail.com | +91 9743352232
 
 ---
 
-Software Testing professional with 7 years of experience in Manual and Automation Testing across web applications. Proven ability in creating, executing, and maintaining high-quality test solutions with strong exposure to API, Accessibility, and Globalization testing. Collaborative team player with hands-on experience in Agile delivery and ownership of end-to-end testing cycles.
+Software Testing professional with 7.5+ years of experience in Manual and Automation Testing across web applications. Proven ability in creating, executing, and maintaining high-quality test solutions with strong exposure to API, Accessibility, and Globalization testing. Collaborative team player with hands-on experience in Agile delivery and ownership of end-to-end testing cycles.
 
 ## Skills
 
