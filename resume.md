@@ -8,7 +8,7 @@ Principal Engineer | Distributed Systems, AI/ML & Cybersecurity
 
 ---
 
-Software engineer with 10 years of experience building cloud platforms and data pipelines across healthcare, financial services, aviation, and telecom. Expertise in distributed systems, AI/ML, and cybersecurity. Leads cross-team architecture and delivery, combining hands-on engineering with mentoring and reusable automation for developer productivity, reliability, and AI-assisted development.
+Software engineer specializing in distributed systems, AI/ML, and cybersecurity, with 10 years of experience building cloud platforms and data pipelines across healthcare, financial services, aviation, and telecom. Leads system design and delivery across teams, mentors engineers, and automates development workflows.
 
 ## Professional Experience
 
