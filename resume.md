@@ -1,6 +1,6 @@
 # Raghu Vijaykumar
 
-Staff Software Engineer | Cloud, Distributed Systems & AI
+Principal Engineer | Distributed Systems, AI/ML & Cybersecurity
 
 +91 9035311376 | raghu.dinka.vijaykumar@gmail.com
 
@@ -8,44 +8,44 @@ Staff Software Engineer | Cloud, Distributed Systems & AI
 
 ---
 
-Software engineer with 10 years of experience building cloud platforms, distributed systems, and data pipelines across healthcare, financial services, aviation, and telecom. Leads cross-team architecture and delivery, combining hands-on engineering with mentoring and reusable automation for developer productivity, reliability, and AI-assisted development.
+I have **10+ years of experience** building distributed systems across healthcare, finance, aviation, and telecom. I led cross-team work to automate replication for **100 TB datasets**, built an AI assistant handling **10,000+ queries a day**, and used **STRIDE threat modeling** to set cloud security standards.
 
 ## Professional Experience
 
 ### Oracle (OHAI) | Bengaluru, India
 #### Staff Software Engineer (IC4) | Feb 2025 - Present
 
-- Led and mentored **10 engineers** on a snapshot-based developer-environment platform; validated the initial architecture through a POC in one month and led delivery of **six environments within a month**.
-- Reduced development-environment provisioning from **eight weeks to under one day** by driving master refresh, reusable snapshots, target provisioning, and cross-team integration across the healthcare cloud platform.
-- Led Semantic Index bootstrap automation across **seven dependency areas**, including GoldenGate replication for **100 TB datasets**, schema upgrades, indexing, and ingestion, enabling repeatable, parallel multi-client deployments.
-- Modernized control-plane CI/CD with automated security patching, deployment-failure escalation, and Docker/Maven optimization, cutting build times by **50%** and standardizing release execution.
-- Established one-box integration and post-deployment validation, increasing recorded integration-test coverage from **0% to 30%** and introducing scenario gates across **10 functional areas**.
-- Built Spring Shell and GraalVM CLI tooling for environment setup and enterprise configuration, reducing selected onboarding workflows from **several days to under one hour**.
-- Automated the post-restore recovery workflow for OpenSearch and LSO Large Semantic Objects, replacing **4–5 hours of manual reindexing** and ~**2 hours of Object Storage media/link recovery** per environment with an integrated, restart-safe restore process.
-- Delivered an observability interface consolidating **27 development environments and 91 automation-hardening stories**, with source-health indicators and drill-downs for operational visibility.
-- Built a TypeScript/Playwright framework for repeatable L0 developer environment validation, integrating on-demand and post-provisioning runs to save **2-3 days of developer effort**.
-- Championed AI-assisted engineering through reusable Codex workflows for PR review, CI recovery, SSH/SQL operations, and documentation publishing; led training and knowledge-sharing sessions reaching **60+ participants**.
+- Led and mentored **10 engineers** building a snapshot-based platform for healthcare cloud development. Validated the architecture in one month and led delivery of **six environments in a month**.
+- Cut environment provisioning from **eight weeks to under one day** by coordinating master refreshes, reusable snapshots, and target provisioning across teams.
+- Led Semantic Index automation across **seven dependencies**, including GoldenGate replication for **100 TB datasets**, schema upgrades, indexing, and ingestion. Enabled parallel deployments for multiple clients.
+- Automated security patching and deployment failure alerts in the control plane. Cut build time by **50%** through CI/CD improvements including Docker and Maven optimization.
+- Built reusable Codex workflows for code review, CI recovery, SSH and SQL operations, and documentation. Led AI-assisted engineering sessions for **60+ participants**.
+- Automated recovery of OpenSearch and large semantic objects after restores. The restart-safe workflow replaced **4-5 hours of manual reindexing** and **about two hours of media and link recovery** per environment.
+- Introduced integration tests and post-deployment checks across **10 functional areas**, raising measured integration test coverage from **0% to 30%**.
+- Built a TypeScript and Playwright framework that validates environments on demand and after provisioning, saving **2-3 days of developer effort**.
+- Cut onboarding tasks from **several days to under an hour** with Spring Shell and GraalVM tools for environment setup and enterprise configuration.
+- Built a dashboard to track source health across **27 development environments** and progress on **91 automation improvements**.
 
 ### Equifax | Remote
 #### Lead Software Engineer (IC3) | Jan 2023 - Jan 2025
 
-- Led platform solutions for an **analytics chatbot, AWS and GCP credit-processing stages, and Oracle-to-BigQuery ingestion**, including **Global Financial Solutions (GFS) on AWS** and GCP processing for sources such as **MORTGAGE and ACRO**.
-- Built an LLM-powered analytics chatbot and SQL agent using Streamlit, Redis, Gemini, Claude, and Llama, supporting **10K+ daily queries** against BigQuery.
-- Increased system throughput **5x** by moving a DynamoDB-based workflow from a public network path to Kinesis Streams with private endpoints, relieving network pressure.
-- Established security and resilience baselines for **Datastream, Dataflow Prime, Cloud Run, and Workbench** on GCP, using STRIDE threat modeling and high-availability/disaster-recovery strategies.
-- Automated Oracle-to-BigQuery ingestion with Datastream and Terraform, reducing ingestion time by **90%**.
+- Led platform engineering for Global Financial Solutions on AWS and credit processing on GCP for MORTGAGE and ACRO data sources.
+- Built an analytics chatbot and SQL agent that handled **10,000+ BigQuery queries per day** using Gemini, Claude, Llama, Streamlit, and Redis.
+- Used **STRIDE threat modeling** to define security controls for Datastream, Dataflow Prime, Cloud Run, and Workbench. Established high availability and disaster recovery requirements for these GCP services.
+- Increased throughput **5x** by moving a DynamoDB workflow off the public network and routing traffic through Kinesis Streams with private endpoints.
+- Cut Oracle-to-BigQuery ingestion time by **90%** with Datastream and Terraform.
 
 #### Senior Software Engineer (IC2) | May 2022 - Jan 2023
 
-- Built resilient GCP/AWS infrastructure supporting **$10M in daily revenue and 100M daily transactions**, using Glue, Athena, EKS, Lambda, Vault, and encryption.
-- Improved batch-processing efficiency **5x** with partitioned, chunk-oriented Spring Batch jobs on GKE.
-- Established a weekly release cadence and integrated security/static scans, reducing change tickets by **90%**.
-- Reduced API regression-testing effort by **80%** by automating Newman CLI test suites in Jenkins.
+- Built AWS and GCP infrastructure supporting **100 million daily transactions** and **$10 million in daily revenue**, using Vault and encryption to protect data.
+- Improved batch processing efficiency **5x** with partitioned Spring Batch jobs on GKE.
+- Integrated security and static analysis scans into weekly releases, reducing change tickets by **90%**.
+- Reduced API regression testing effort by **80%** with automated Newman test suites in Jenkins.
 
 ### Boeing | Bengaluru, India
 #### Senior Software Engineer (IC2) | May 2021 - May 2022
 
-- Consolidated **10 services** into a deployment stack using Jenkins, Docker, Kubernetes, and Helm, reducing deployment time by **60%**; standardized health checks, metrics, and Aqua vulnerability scans.
+- Consolidated **10 services** into a deployment stack using Jenkins, Docker, Kubernetes, and Helm, reducing deployment time by **60%**. Standardized health checks, metrics, and Aqua vulnerability scans.
 - Added Newman API tests to CI/CD, reducing manual checks by **90%**, and optimized BigQuery storage with normalization and timestamp-range changes, cutting storage costs by **80%**.
 - Supported OpenShift setup for defense teams' ITAR requirements, reducing time to market by **two months**.
 
@@ -58,21 +58,23 @@ Software engineer with 10 years of experience building cloud platforms, distribu
 #### Software Engineer | Jun 2016 - Jun 2018
 
 - Benchmarked a MySQL NDB in-memory cluster to **1M transactions per second** across four highly available virtual machines.
-- Developed charging-protocol REST APIs using JNI for Java/C++ integration, supporting **1,000 transactions per second**; tested GPRS tunneling for roaming services at similar throughput.
+- Developed charging-protocol REST APIs using JNI for Java/C++ integration, supporting **1,000 transactions per second**. Tested GPRS tunneling for roaming services at similar throughput.
 - Contributed to **five telecom products** spanning subscriber, loyalty, and charging systems, meeting required protocol specifications.
+
+## Technical Skills
+
+- **Distributed systems:** Event streaming, replication, batch processing, high availability, disaster recovery, Apache Beam, Dataflow, Kinesis, GoldenGate, Datastream, NiFi, Spring Batch.
+- **AI/ML:** LLM agents, retrieval-augmented generation (RAG), LangChain, LangGraph, Vertex AI, OCI Generative AI, Gemini, Claude, Llama, Codex.
+- **Cybersecurity:** STRIDE threat modeling, private endpoints, secrets management with Vault, encryption, automated patching, static analysis, vulnerability scanning with Aqua.
+- **Cloud and infrastructure:** OCI, AWS, GCP, Kubernetes, EKS, GKE, Lambda, Glue, Athena, Docker, OpenShift, Terraform, Helm, Jenkins, Maven, Grafana.
+- **Data platforms:** BigQuery, OpenSearch, Oracle Database, MySQL NDB, PostgreSQL, DynamoDB, Firestore, Redis.
+- **Languages and frameworks:** Java, Python, SQL, TypeScript, Spring, Spring Shell, GraalVM, Playwright, Flutter.
 
 ## Personal Projects
 
 - **[Revise Labs](https://www.youtube.com/@reviselabs):** Teach STEM concepts through short videos animated with Remotion, React Three Fiber (R3F), and Three.js for **150+ combined subscribers and followers** on YouTube and Instagram.
 - **[Paper To Reel](https://github.com/raghu-vijaykumar/PaperToReel):** Developing a comic-to-video pipeline using OCR, LangGraph/LLMs, text-to-speech, and video generation. [Video samples](https://www.youtube.com/@PlotBlitz).
-- **[Engineering Blog](https://raghu-vijaykumar.github.io/blog/):** Built with Hugo and GitHub Pages; published **five or more** long-form posts on distributed systems and engineering challenges.
-
-## Technical Skills
-
-- **Languages & frameworks:** Java, Spring, Spring Shell, GraalVM, Python, TypeScript, SQL, Flutter.
-- **Cloud & delivery:** OCI, GCP, AWS, Kubernetes, Docker, OpenShift, Terraform, Helm, Jenkins, Maven, CI/CD, Playwright.
-- **Data platforms:** Apache Beam/Dataflow, NiFi, GoldenGate, Datastream, Kinesis, BigQuery, OpenSearch, Oracle Database, MySQL, PostgreSQL, DynamoDB, Firestore, Redis.
-- **AI & reliability:** LangChain, LangGraph, RAG, LLM agents, Codex skills, Vertex AI, OCI Generative AI, Grafana, Vault, STRIDE, high availability and disaster recovery.
+- **[Engineering Blog](https://raghu-vijaykumar.github.io/blog/):** Built with Hugo and GitHub Pages. Published **5+** long-form posts on distributed systems and engineering challenges.
 
 ## Education
 
