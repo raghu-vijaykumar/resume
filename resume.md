@@ -8,7 +8,7 @@ Principal Engineer | Distributed Systems, AI/ML & Cybersecurity
 
 ---
 
-I have **10+ years of experience** building distributed systems across healthcare, finance, aviation, and telecom. I led cross-team work to automate replication for **100 TB datasets**, built an AI assistant handling **10,000+ queries a day**, and used **STRIDE threat modeling** to set cloud security standards.
+Software engineer with 10 years of experience building cloud platforms and data pipelines across healthcare, financial services, aviation, and telecom. Expertise in distributed systems, AI/ML, and cybersecurity. Leads cross-team architecture and delivery, combining hands-on engineering with mentoring and reusable automation for developer productivity, reliability, and AI-assisted development.
 
 ## Professional Experience
 
